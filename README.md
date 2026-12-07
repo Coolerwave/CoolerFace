@@ -3,6 +3,10 @@
 
 CoolerFace — приложение для Apple Watch (с компаньоном для iPhone), которое правит кеш MobileGestalt на часах и включает скрытые возможности watchOS: циферблаты Hermès и Ultra, Always On, кнопку действия, двойное касание, функции Siri и Apple Intelligence и другие. Это форк HermesEnabler с отдельной вкладкой «Бэкап» и дополнительными защитами от ошибок.
 
+![Built with Grok](https://img.shields.io/badge/built%20with-Grok-black)
+
+Built with Grok.
+
 ![](image.png)
 
 ## Видео
